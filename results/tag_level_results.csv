@@ -1,0 +1,256 @@
+jd_id,title,skill,raw_model_tag,normalisation,in_ground_truth,in_model_prediction,label,requirement_type,error_reason,evidence,note,owner_review
+JD001,Data Analyst Intern,Microsoft Excel,Microsoft Excel,exact,True,True,Correct,required,,"We need someone who knows Python, Statistics and Microsoft Excel.",,pending
+JD001,Data Analyst Intern,Python,Python,exact,True,True,Correct,required,,"We need someone who knows Python, Statistics and Microsoft Excel.",,pending
+JD001,Data Analyst Intern,Statistics,Statistics,exact,True,True,Correct,required,,"We need someone who knows Python, Statistics and Microsoft Excel.",,pending
+JD001,Data Analyst Intern,Teamwork,Teamwork,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Teamwork' is not in the approved vocabulary and is not mentioned in the description.,,confirmed (D6)
+JD001,Data Analyst Intern,Data Cleaning,,,True,False,Missing,optional,missed_optional,"Data Cleaning is a plus, not a must.",,pending
+JD002,Frontend Developer Intern,CSS,CSS,exact,True,True,Correct,required,,"You will use React, TypeScript, CSS and JavaScript every day.",,pending
+JD002,Frontend Developer Intern,JavaScript,JavaScript,exact,True,True,Correct,required,,"You will use React, TypeScript, CSS and JavaScript every day.",,pending
+JD002,Frontend Developer Intern,TypeScript,TypeScript,exact,True,True,Correct,required,,"You will use React, TypeScript, CSS and JavaScript every day.",,pending
+JD002,Frontend Developer Intern,HTML,,,True,False,Missing,optional,missed_optional,Nice to have: HTML.,,pending
+JD002,Frontend Developer Intern,React,,,True,False,Missing,required,missed_required,"You will use React, TypeScript, CSS and JavaScript every day.",,pending
+JD003,Backend Developer Intern,Docker,Docker,exact,True,True,Correct,required,,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",,pending
+JD003,Backend Developer Intern,Node.js,Node,synonym,True,True,Correct,required,,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",Synonym 'Node' -> 'Node.js': Common short name for the same runtime,pending
+JD003,Backend Developer Intern,PostgreSQL,PostgreSQL,exact,True,True,Correct,required,,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",,pending
+JD003,Backend Developer Intern,REST APIs,REST APIs,exact,True,True,Correct,required,,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",,pending
+JD003,Backend Developer Intern,Leadership,Leadership,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Leadership' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD003,Backend Developer Intern,Git,,,True,False,Missing,required,missed_required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",,pending
+JD003,Backend Developer Intern,Python,,,True,False,Missing,optional,missed_optional,Bonus if you have used Python.,,pending
+JD004,Content Writer Intern,Content Writing,Content Writing,exact,True,True,Correct,required,,"We need someone who knows Content Writing, Research and WordPress.",,pending
+JD004,Content Writer Intern,Research,Research,exact,True,True,Correct,required,,"We need someone who knows Content Writing, Research and WordPress.",,pending
+JD004,Content Writer Intern,SEO,SEO,exact,True,True,Correct,optional,,Bonus if you have used SEO.,,pending
+JD004,Content Writer Intern,WordPress,WordPress,exact,True,True,Correct,required,,"We need someone who knows Content Writing, Research and WordPress.",,pending
+JD004,Content Writer Intern,SAP,SAP,exact,False,True,Wrong,,in_vocabulary_unsupported,'SAP' is approved vocabulary but the description never mentions it or its synonyms.,,pending
+JD005,Marketing Intern,Canva,Canva,exact,True,True,Correct,required,,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",,pending
+JD005,Marketing Intern,Copywriting,Copywriting,exact,True,True,Correct,required,,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",,pending
+JD005,Marketing Intern,Email Marketing,Email Marketing,exact,True,True,Correct,required,,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",,pending
+JD005,Marketing Intern,Google Analytics,Google Analytics,exact,True,True,Correct,required,,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",,pending
+JD005,Marketing Intern,Social Media Marketing,Social Media Marketing,exact,True,True,Correct,optional,,Bonus if you have used Social Media Marketing.,,pending
+JD005,Marketing Intern,Machine Learning,Machine Learning,exact,False,True,Wrong,,in_vocabulary_unsupported,'Machine Learning' is approved vocabulary but the description never mentions it or its synonyms.,,pending
+JD006,UI/UX Design Intern,Design Systems,Design Systems,exact,True,True,Correct,required,,"You will use Wireframing, User Research, Figma and Design Systems every day.",,pending
+JD006,UI/UX Design Intern,Figma,Figma,exact,True,True,Correct,required,,"You will use Wireframing, User Research, Figma and Design Systems every day.",,pending
+JD006,UI/UX Design Intern,User Research,User Research,exact,True,True,Correct,required,,"You will use Wireframing, User Research, Figma and Design Systems every day.",,pending
+JD006,UI/UX Design Intern,Wireframing,Wireframing,exact,True,True,Correct,required,,"You will use Wireframing, User Research, Figma and Design Systems every day.",,pending
+JD006,UI/UX Design Intern,Prototyping,,,True,False,Missing,optional,missed_optional,Nice to have: Prototyping.,,pending
+JD007,Finance Intern,Accounting,Accounting,exact,True,True,Correct,required,,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",,pending
+JD007,Finance Intern,Financial Modelling,Financial Modeling,synonym,True,True,Correct,required,,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",Synonym 'Financial Modeling' -> 'Financial Modelling': US/UK spelling variant of the approved term,pending
+JD007,Finance Intern,GST,GST,exact,True,True,Correct,required,,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",,pending
+JD007,Finance Intern,Microsoft Excel,Microsoft Excel,exact,True,True,Correct,required,,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",,pending
+JD007,Finance Intern,Kubernetes,Kubernetes,exact,False,True,Wrong,,in_vocabulary_unsupported,'Kubernetes' is approved vocabulary but the description never mentions it or its synonyms.,,confirmed (D9)
+JD007,Finance Intern,Tally,,,True,False,Missing,optional,missed_optional,Bonus if you have used Tally.,,pending
+JD008,Machine Learning Intern,PyTorch,PyTorch,exact,True,True,Correct,required,,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,pending
+JD008,Machine Learning Intern,Python,Python,exact,True,True,Correct,required,,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,pending
+JD008,Machine Learning Intern,SQL,SQL,exact,True,True,Correct,required,,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,pending
+JD008,Machine Learning Intern,Statistics,Statistics,exact,True,True,Correct,required,,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,pending
+JD008,Machine Learning Intern,Time Management,Time Management,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Time Management' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD008,Machine Learning Intern,Machine Learning,,,True,False,Missing,required,missed_required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",,confirmed (D4)
+JD008,Machine Learning Intern,Pandas,,,True,False,Missing,optional,missed_optional,Bonus if you have used Pandas.,,pending
+JD009,Customer Support Intern,Customer Support,Customer Support,exact,True,True,Correct,required,,"We need someone who knows Customer Support, Microsoft Excel and Written English.",,pending
+JD009,Customer Support Intern,Written English,Written English,exact,True,True,Correct,required,,"We need someone who knows Customer Support, Microsoft Excel and Written English.",,pending
+JD009,Customer Support Intern,Zendesk,Zendesk,exact,True,True,Correct,optional,,Bonus if you have used Zendesk.,,pending
+JD009,Customer Support Intern,Microsoft Excel,,,True,False,Missing,required,missed_required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",,pending
+JD010,HR Intern,Recruiting,Recruiting,exact,True,True,Correct,required,,"You will use Recruiting, Interviewing and HR Operations every day.",,pending
+JD010,HR Intern,HR Operations,,,True,False,Missing,required,missed_required,"You will use Recruiting, Interviewing and HR Operations every day.",,pending
+JD010,HR Intern,Interviewing,,,True,False,Missing,required,missed_required,"You will use Recruiting, Interviewing and HR Operations every day.",,pending
+JD010,HR Intern,Microsoft Excel,,,True,False,Missing,optional,missed_optional,"Microsoft Excel is a plus, not a must.",,pending
+JD011,Data Analyst Intern,Data Cleaning,Data Cleaning,exact,True,True,Correct,required,,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,pending
+JD011,Data Analyst Intern,Microsoft Excel,Microsoft Excel,exact,True,True,Correct,required,,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,pending
+JD011,Data Analyst Intern,Power BI,Power BI,exact,True,True,Correct,required,,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,pending
+JD011,Data Analyst Intern,Python,Python,exact,True,True,Correct,optional,,Bonus if you have used Python.,,pending
+JD011,Data Analyst Intern,SQL,SQL,exact,True,True,Correct,required,,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,pending
+JD011,Data Analyst Intern,Tableau,Tableau,exact,True,True,Correct,required,,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",,pending
+JD011,Data Analyst Intern,Leadership,Leadership,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Leadership' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD012,Frontend Developer Intern,CSS,CSS,exact,True,True,Correct,required,,"You will use CSS, TypeScript and Git every day.",,pending
+JD012,Frontend Developer Intern,Git,Git,exact,True,True,Correct,required,,"You will use CSS, TypeScript and Git every day.",,pending
+JD012,Frontend Developer Intern,TypeScript,TypeScript,exact,True,True,Correct,required,,"You will use CSS, TypeScript and Git every day.",,pending
+JD012,Frontend Developer Intern,Kubernetes,Kubernetes,exact,False,True,Wrong,,in_vocabulary_unsupported,'Kubernetes' is approved vocabulary but the description never mentions it or its synonyms.,,pending
+JD012,Frontend Developer Intern,HTML,,,True,False,Missing,optional,missed_optional,Bonus if you have used HTML.,,pending
+JD013,Backend Developer Intern,Node.js,Node,synonym,True,True,Correct,required,,"You will use Node.js, PostgreSQL and Python every day.",Synonym 'Node' -> 'Node.js': Common short name for the same runtime,pending
+JD013,Backend Developer Intern,Python,Python,exact,True,True,Correct,required,,"You will use Node.js, PostgreSQL and Python every day.",,pending
+JD013,Backend Developer Intern,Problem Solving,Problem Solving,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Problem Solving' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD013,Backend Developer Intern,Docker,,,True,False,Missing,optional,missed_optional,Nice to have: Docker.,,pending
+JD013,Backend Developer Intern,PostgreSQL,,,True,False,Missing,required,missed_required,"You will use Node.js, PostgreSQL and Python every day.",,pending
+JD014,Content Writer Intern,Research,Research,exact,True,True,Correct,required,,"We need someone who knows Research, SEO and Content Writing.",,pending
+JD014,Content Writer Intern,SEO,SEO,exact,True,True,Correct,required,,"We need someone who knows Research, SEO and Content Writing.",,pending
+JD014,Content Writer Intern,Content Writing,,,True,False,Missing,required,missed_required,"We need someone who knows Research, SEO and Content Writing.",,pending
+JD014,Content Writer Intern,WordPress,,,True,False,Missing,optional,missed_optional,"WordPress is a plus, not a must.",,pending
+JD015,Marketing Intern,Copywriting,Copywriting,exact,True,True,Correct,required,,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",,pending
+JD015,Marketing Intern,Email Marketing,Email Marketing,exact,True,True,Correct,required,,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",,pending
+JD015,Marketing Intern,Google Analytics,Google Analytics,exact,True,True,Correct,required,,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",,pending
+JD015,Marketing Intern,Leadership,Leadership,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Leadership' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD015,Marketing Intern,Canva,,,True,False,Missing,required,missed_required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",,pending
+JD015,Marketing Intern,Social Media Marketing,,,True,False,Missing,optional,missed_optional,Bonus if you have used Social Media Marketing.,,pending
+JD016,UI/UX Design Intern,Design Systems,Design Systems,exact,True,True,Correct,required,,"You must be comfortable with Prototyping, Figma and Design Systems.",,pending
+JD016,UI/UX Design Intern,Prototyping,Prototyping,exact,True,True,Correct,required,,"You must be comfortable with Prototyping, Figma and Design Systems.",,pending
+JD016,UI/UX Design Intern,Figma,,,True,False,Missing,required,missed_required,"You must be comfortable with Prototyping, Figma and Design Systems.",,pending
+JD016,UI/UX Design Intern,Wireframing,,,True,False,Missing,optional,missed_optional,Nice to have: Wireframing.,,pending
+JD017,Finance Intern,Accounting,Accounting,exact,True,True,Correct,required,,"Required: Tally, Accounting and Financial Modelling.",,pending
+JD017,Finance Intern,Financial Modelling,Financial Modeling,synonym,True,True,Correct,required,,"Required: Tally, Accounting and Financial Modelling.",Synonym 'Financial Modeling' -> 'Financial Modelling': US/UK spelling variant of the approved term,pending
+JD017,Finance Intern,Tally,Tally,exact,True,True,Correct,required,,"Required: Tally, Accounting and Financial Modelling.",,pending
+JD017,Finance Intern,GST,,,True,False,Missing,optional,missed_optional,Bonus if you have used GST.,,confirmed (D8)
+JD018,Machine Learning Intern,Machine Learning,Machine Learning,exact,True,True,Correct,required,,"Required: Machine Learning, Pandas, SQL and PyTorch.",,pending
+JD018,Machine Learning Intern,Pandas,Pandas,exact,True,True,Correct,required,,"Required: Machine Learning, Pandas, SQL and PyTorch.",,pending
+JD018,Machine Learning Intern,PyTorch,PyTorch,exact,True,True,Correct,required,,"Required: Machine Learning, Pandas, SQL and PyTorch.",,pending
+JD018,Machine Learning Intern,SQL,SQL,exact,True,True,Correct,required,,"Required: Machine Learning, Pandas, SQL and PyTorch.",,pending
+JD018,Machine Learning Intern,Blockchain,Blockchain,exact,False,True,Wrong,,in_vocabulary_unsupported,'Blockchain' is approved vocabulary but the description never mentions it or its synonyms.,,pending
+JD018,Machine Learning Intern,Statistics,,,True,False,Missing,optional,missed_optional,Bonus if you have used Statistics.,,pending
+JD019,Customer Support Intern,Customer Support,Customer Support,exact,True,True,Correct,required,,"We need someone who knows Microsoft Excel, Customer Support and Written English.",,pending
+JD019,Customer Support Intern,Microsoft Excel,Microsoft Excel,exact,True,True,Correct,required,,"We need someone who knows Microsoft Excel, Customer Support and Written English.",,pending
+JD019,Customer Support Intern,Teamwork,Teamwork,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Teamwork' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD019,Customer Support Intern,Written English,,,True,False,Missing,required,missed_required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",,pending
+JD019,Customer Support Intern,Zendesk,,,True,False,Missing,optional,missed_optional,Bonus if you have used Zendesk.,,pending
+JD020,HR Intern,Interviewing,Interviewing,exact,True,True,Correct,required,,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",,pending
+JD020,HR Intern,Microsoft Excel,Excel,synonym,True,True,Correct,required,,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",Synonym 'Excel' -> 'Microsoft Excel': Common short name for the same product,pending
+JD020,HR Intern,Recruiting,Recruiting,exact,True,True,Correct,required,,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",,pending
+JD020,HR Intern,HR Operations,,,True,False,Missing,optional,missed_optional,"HR Operations is a plus, not a must.",,pending
+JD021,Data Analyst Intern,Data Cleaning,Data Cleaning,exact,True,True,Correct,required,,"Required: SQL, Tableau, Data Cleaning and Statistics.",,pending
+JD021,Data Analyst Intern,SQL,SQL,exact,True,True,Correct,required,,"Required: SQL, Tableau, Data Cleaning and Statistics.",,pending
+JD021,Data Analyst Intern,Statistics,Statistics,exact,True,True,Correct,required,,"Required: SQL, Tableau, Data Cleaning and Statistics.",,pending
+JD021,Data Analyst Intern,Tableau,Tableau,exact,True,True,Correct,required,,"Required: SQL, Tableau, Data Cleaning and Statistics.",,pending
+JD021,Data Analyst Intern,Python,,,True,False,Missing,optional,missed_optional,Nice to have: Python.,,pending
+JD022,Frontend Developer Intern,CSS,CSS,exact,True,True,Correct,required,,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",,pending
+JD022,Frontend Developer Intern,Git,Git,exact,True,True,Correct,optional,,"Git is a plus, not a must.",,pending
+JD022,Frontend Developer Intern,JavaScript,JS,synonym,True,True,Correct,required,,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",Synonym 'JS' -> 'JavaScript': Standard abbreviation,pending
+JD022,Frontend Developer Intern,React,React,exact,True,True,Correct,required,,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",,pending
+JD022,Frontend Developer Intern,TypeScript,TypeScript,exact,True,True,Correct,required,,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",,pending
+JD022,Frontend Developer Intern,HTML,,,True,False,Missing,required,missed_required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",,pending
+JD023,Backend Developer Intern,Docker,Docker,exact,True,True,Correct,required,,"We need someone who knows Python, Docker, Node.js and REST APIs.",,pending
+JD023,Backend Developer Intern,Node.js,Node,synonym,True,True,Correct,required,,"We need someone who knows Python, Docker, Node.js and REST APIs.",Synonym 'Node' -> 'Node.js': Common short name for the same runtime,pending
+JD023,Backend Developer Intern,PostgreSQL,PostgreSQL,exact,True,True,Correct,optional,,Bonus if you have used PostgreSQL.,,pending
+JD023,Backend Developer Intern,Python,Python,exact,True,True,Correct,required,,"We need someone who knows Python, Docker, Node.js and REST APIs.",,pending
+JD023,Backend Developer Intern,REST APIs,API,synonym,True,True,Correct,required,,"We need someone who knows Python, Docker, Node.js and REST APIs.",Synonym 'API' -> 'REST APIs': Truncated form; accepted only because REST APIs is the sole API skill in the vocabulary and the JD names it explicitly (JUDGEMENT CALL) | Model tag 'API' mapped to REST APIs (flagged judgement call; see sensitivity analysis).,confirmed (D1)
+JD023,Backend Developer Intern,Communication,Communication,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,Only boilerplate 'Good communication matters in this team.' appears; 'Communication' is not an approved skill and is not equivalent to 'Written English'.,,pending
+JD024,Content Writer Intern,Copy Editing,Copy Editing,exact,True,True,Correct,required,,"We need someone who knows WordPress, Copy Editing and SEO.",,pending
+JD024,Content Writer Intern,SEO,SEO,exact,True,True,Correct,required,,"We need someone who knows WordPress, Copy Editing and SEO.",,pending
+JD024,Content Writer Intern,WordPress,WordPress,exact,True,True,Correct,required,,"We need someone who knows WordPress, Copy Editing and SEO.",,pending
+JD024,Content Writer Intern,Research,,,True,False,Missing,optional,missed_optional,"Research is a plus, not a must.",,pending
+JD025,Marketing Intern,Canva,Canva,exact,True,True,Correct,required,,"We need someone who knows Canva, Google Analytics and Email Marketing.",,pending
+JD025,Marketing Intern,Email Marketing,Email Marketing,exact,True,True,Correct,required,,"We need someone who knows Canva, Google Analytics and Email Marketing.",,pending
+JD025,Marketing Intern,Google Analytics,Google Analytics,exact,True,True,Correct,required,,"We need someone who knows Canva, Google Analytics and Email Marketing.",,pending
+JD025,Marketing Intern,Kubernetes,Kubernetes,exact,False,True,Wrong,,in_vocabulary_unsupported,'Kubernetes' is approved vocabulary but the description never mentions it or its synonyms.,,pending
+JD025,Marketing Intern,Leadership,Leadership,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Leadership' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD025,Marketing Intern,Social Media Marketing,,,True,False,Missing,optional,missed_optional,"Social Media Marketing is a plus, not a must.",,pending
+JD026,UI/UX Design Intern,Design Systems,Design Systems,exact,True,True,Correct,required,,"We need someone who knows Wireframing, Design Systems and Figma.",,pending
+JD026,UI/UX Design Intern,Figma,Figma,exact,True,True,Correct,required,,"We need someone who knows Wireframing, Design Systems and Figma.",,pending
+JD026,UI/UX Design Intern,Wireframing,Wireframing,exact,True,True,Correct,required,,"We need someone who knows Wireframing, Design Systems and Figma.",,pending
+JD026,UI/UX Design Intern,Leadership,Leadership,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Leadership' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD026,UI/UX Design Intern,Prototyping,,,True,False,Missing,optional,missed_optional,"Prototyping is a plus, not a must.",,pending
+JD027,Finance Intern,Financial Modelling,Financial Modeling,synonym,True,True,Correct,required,,"You will use GST, Accounting, Tally and Financial Modelling every day.",Synonym 'Financial Modeling' -> 'Financial Modelling': US/UK spelling variant of the approved term,pending
+JD027,Finance Intern,Tally,Tally,exact,True,True,Correct,required,,"You will use GST, Accounting, Tally and Financial Modelling every day.",,pending
+JD027,Finance Intern,Problem Solving,Problem Solving,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Problem Solving' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD027,Finance Intern,Accounting,,,True,False,Missing,required,missed_required,"You will use GST, Accounting, Tally and Financial Modelling every day.",,pending
+JD027,Finance Intern,GST,,,True,False,Missing,required,missed_required,"You will use GST, Accounting, Tally and Financial Modelling every day.",,pending
+JD027,Finance Intern,Microsoft Excel,,,True,False,Missing,optional,missed_optional,Nice to have: Microsoft Excel.,,pending
+JD028,Machine Learning Intern,Pandas,Pandas,exact,True,True,Correct,required,,"You will use Machine Learning, Pandas and PyTorch every day.",,pending
+JD028,Machine Learning Intern,PyTorch,PyTorch,exact,True,True,Correct,required,,"You will use Machine Learning, Pandas and PyTorch every day.",,pending
+JD028,Machine Learning Intern,Python,Python,exact,True,True,Correct,optional,,Bonus if you have used Python.,,pending
+JD028,Machine Learning Intern,Machine Learning,,,True,False,Missing,required,missed_required,"You will use Machine Learning, Pandas and PyTorch every day.",,confirmed (D4)
+JD029,Customer Support Intern,Customer Support,Customer Support,exact,True,True,Correct,optional,,Nice to have: Customer Support.,"Title says Customer Support, but the description lists it as 'Nice to have'. Annotated OPTIONAL because the description text is the evidence; title alone is not.",confirmed (D3)
+JD029,Customer Support Intern,Microsoft Excel,Microsoft Excel,exact,True,True,Correct,required,,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",,pending
+JD029,Customer Support Intern,Written English,Written English,exact,True,True,Correct,required,,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",,pending
+JD029,Customer Support Intern,Zendesk,,,True,False,Missing,required,missed_required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",,pending
+JD030,HR Intern,HR Operations,HR Operations,exact,True,True,Correct,required,,"Required: Microsoft Excel, HR Operations and Recruiting.",,pending
+JD030,HR Intern,Microsoft Excel,Excel,synonym,True,True,Correct,required,,"Required: Microsoft Excel, HR Operations and Recruiting.",Synonym 'Excel' -> 'Microsoft Excel': Common short name for the same product,pending
+JD030,HR Intern,Recruiting,Recruiting,exact,True,True,Correct,required,,"Required: Microsoft Excel, HR Operations and Recruiting.",,pending
+JD030,HR Intern,Blockchain,Blockchain,exact,False,True,Wrong,,in_vocabulary_unsupported,'Blockchain' is approved vocabulary but the description never mentions it or its synonyms.,,pending
+JD030,HR Intern,Leadership,Leadership,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Leadership' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD030,HR Intern,Interviewing,,,True,False,Missing,optional,missed_optional,"Interviewing is a plus, not a must.",,pending
+JD031,Data Analyst Intern,Data Cleaning,Data Cleaning,exact,True,True,Correct,required,,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",,pending
+JD031,Data Analyst Intern,Microsoft Excel,Excel,synonym,True,True,Correct,required,,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",Synonym 'Excel' -> 'Microsoft Excel': Common short name for the same product,pending
+JD031,Data Analyst Intern,Python,Python,exact,True,True,Correct,required,,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",,pending
+JD031,Data Analyst Intern,Statistics,Statistics,exact,True,True,Correct,required,,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",,pending
+JD031,Data Analyst Intern,Communication,Communication,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,Only boilerplate 'Good communication matters in this team.' appears; 'Communication' is not an approved skill and is not equivalent to 'Written English'.,,confirmed (D7)
+JD031,Data Analyst Intern,SQL,,,True,False,Missing,optional,missed_optional,"SQL is a plus, not a must.",,pending
+JD032,Frontend Developer Intern,Git,Git,exact,True,True,Correct,required,,"You will use React, HTML, JavaScript and Git every day.",,pending
+JD032,Frontend Developer Intern,HTML,HTML,exact,True,True,Correct,required,,"You will use React, HTML, JavaScript and Git every day.",,pending
+JD032,Frontend Developer Intern,JavaScript,JavaScript,exact,True,True,Correct,required,,"You will use React, HTML, JavaScript and Git every day.",,pending
+JD032,Frontend Developer Intern,React,React,exact,True,True,Correct,required,,"You will use React, HTML, JavaScript and Git every day.",,pending
+JD032,Frontend Developer Intern,CSS,,,True,False,Missing,optional,missed_optional,Bonus if you have used CSS.,,pending
+JD033,Backend Developer Intern,Git,Git,exact,True,True,Correct,required,,"Required: Python, Node.js, PostgreSQL and Git.",,pending
+JD033,Backend Developer Intern,Node.js,Node.js,exact,True,True,Correct,required,,"Required: Python, Node.js, PostgreSQL and Git.",,pending
+JD033,Backend Developer Intern,PostgreSQL,Postgres,synonym,True,True,Correct,required,,"Required: Python, Node.js, PostgreSQL and Git.",Synonym 'Postgres' -> 'PostgreSQL': Common short name for the same database,pending
+JD033,Backend Developer Intern,Python,Python,exact,True,True,Correct,required,,"Required: Python, Node.js, PostgreSQL and Git.",,pending
+JD033,Backend Developer Intern,REST APIs,,,True,False,Missing,optional,missed_optional,Nice to have: REST APIs.,,confirmed (D8)
+JD034,Content Writer Intern,Content Writing,Content Writing,exact,True,True,Correct,required,,"You will use WordPress, Research and Content Writing every day.",,pending
+JD034,Content Writer Intern,Research,Research,exact,True,True,Correct,required,,"You will use WordPress, Research and Content Writing every day.",,pending
+JD034,Content Writer Intern,SEO,SEO,exact,True,True,Correct,optional,,Nice to have: SEO.,,pending
+JD034,Content Writer Intern,WordPress,WordPress,exact,True,True,Correct,required,,"You will use WordPress, Research and Content Writing every day.",,pending
+JD035,Marketing Intern,Canva,Canva,exact,True,True,Correct,required,,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",,pending
+JD035,Marketing Intern,Copywriting,Copywriting,exact,True,True,Correct,required,,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",,pending
+JD035,Marketing Intern,Email Marketing,Email Marketing,exact,True,True,Correct,required,,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",,pending
+JD035,Marketing Intern,Google Analytics,Google Analytics,exact,True,True,Correct,required,,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",,pending
+JD035,Marketing Intern,Social Media Marketing,Social Media Marketing,exact,True,True,Correct,optional,,Nice to have: Social Media Marketing.,,pending
+JD035,Marketing Intern,Blockchain,Blockchain,exact,False,True,Wrong,,in_vocabulary_unsupported,'Blockchain' is approved vocabulary but the description never mentions it or its synonyms.,,pending
+JD036,UI/UX Design Intern,Figma,Figma,exact,True,True,Correct,required,,"Required: User Research, Figma and Wireframing.",,pending
+JD036,UI/UX Design Intern,User Research,User Research,exact,True,True,Correct,required,,"Required: User Research, Figma and Wireframing.",,pending
+JD036,UI/UX Design Intern,Wireframing,Wireframing,exact,True,True,Correct,required,,"Required: User Research, Figma and Wireframing.",,pending
+JD036,UI/UX Design Intern,Design Systems,,,True,False,Missing,optional,missed_optional,"Design Systems is a plus, not a must.",,pending
+JD037,Finance Intern,Accounting,Accounting,exact,True,True,Correct,required,,"You will use Financial Modelling, Tally and Accounting every day.",,pending
+JD037,Finance Intern,Financial Modelling,Financial Modelling,exact,True,True,Correct,required,,"You will use Financial Modelling, Tally and Accounting every day.",,pending
+JD037,Finance Intern,Tally,Tally,exact,True,True,Correct,required,,"You will use Financial Modelling, Tally and Accounting every day.",,pending
+JD037,Finance Intern,GST,,,True,False,Missing,optional,missed_optional,Bonus if you have used GST.,,pending
+JD038,Machine Learning Intern,Machine Learning,Machine Learning,exact,True,True,Correct,optional,,Bonus if you have used Machine Learning.,,pending
+JD038,Machine Learning Intern,Pandas,Pandas,exact,True,True,Correct,required,,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,pending
+JD038,Machine Learning Intern,PyTorch,PyTorch,exact,True,True,Correct,required,,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,pending
+JD038,Machine Learning Intern,Python,Python,exact,True,True,Correct,required,,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,pending
+JD038,Machine Learning Intern,SQL,SQL,exact,True,True,Correct,required,,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,pending
+JD038,Machine Learning Intern,Statistics,Statistics,exact,True,True,Correct,required,,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",,pending
+JD039,Customer Support Intern,Customer Support,Customer Support,exact,True,True,Correct,required,,"You will use Microsoft Excel, Customer Support and Written English every day.",,pending
+JD039,Customer Support Intern,Microsoft Excel,Microsoft Excel,exact,True,True,Correct,required,,"You will use Microsoft Excel, Customer Support and Written English every day.",,pending
+JD039,Customer Support Intern,Written English,Written English,exact,True,True,Correct,required,,"You will use Microsoft Excel, Customer Support and Written English every day.",,pending
+JD039,Customer Support Intern,Zendesk,Zendesk,exact,True,True,Correct,optional,,"Zendesk is a plus, not a must.",,pending
+JD039,Customer Support Intern,Teamwork,Teamwork,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Teamwork' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD040,HR Intern,HR Operations,HR Operations,exact,True,True,Correct,optional,,"HR Operations is a plus, not a must.",,pending
+JD040,HR Intern,Interviewing,Interviewing,exact,True,True,Correct,required,,"Required: Recruiting, Interviewing and Microsoft Excel.",,pending
+JD040,HR Intern,Microsoft Excel,Microsoft Excel,exact,True,True,Correct,required,,"Required: Recruiting, Interviewing and Microsoft Excel.",,pending
+JD040,HR Intern,Recruiting,Recruiting,exact,True,True,Correct,required,,"Required: Recruiting, Interviewing and Microsoft Excel.",,pending
+JD040,HR Intern,Leadership,Leadership,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Leadership' is not in the approved vocabulary and is not mentioned in the description.,,confirmed (D10)
+JD040,HR Intern,SAP,SAP,exact,False,True,Wrong,,in_vocabulary_unsupported,'SAP' is approved vocabulary but the description never mentions it or its synonyms.,,confirmed (D10)
+JD041,Data Analyst Intern,Data Cleaning,Data Cleaning,exact,True,True,Correct,required,,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",,pending
+JD041,Data Analyst Intern,Microsoft Excel,Microsoft Excel,exact,True,True,Correct,required,,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",,pending
+JD041,Data Analyst Intern,Machine Learning,Machine Learning,exact,False,True,Wrong,,in_vocabulary_unsupported,'Machine Learning' is approved vocabulary but the description never mentions it or its synonyms.,,confirmed (D11)
+JD041,Data Analyst Intern,Power BI,,,True,False,Missing,required,missed_required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",,confirmed (D11)
+JD041,Data Analyst Intern,SQL,,,True,False,Missing,optional,missed_optional,Bonus if you have used SQL.,,pending
+JD042,Frontend Developer Intern,Git,Git,exact,True,True,Correct,required,,"We need someone who knows JavaScript, React and Git.",,pending
+JD042,Frontend Developer Intern,JavaScript,JavaScript,exact,True,True,Correct,required,,"We need someone who knows JavaScript, React and Git.",,pending
+JD042,Frontend Developer Intern,React,React,exact,True,True,Correct,required,,"We need someone who knows JavaScript, React and Git.",,pending
+JD042,Frontend Developer Intern,CSS,,,True,False,Missing,optional,missed_optional,"CSS is a plus, not a must.",,confirmed (D8)
+JD043,Backend Developer Intern,Git,Git,exact,True,True,Correct,optional,,Nice to have: Git.,,pending
+JD043,Backend Developer Intern,Node.js,Node,synonym,True,True,Correct,required,,"Required: REST APIs, PostgreSQL and Node.js.",Synonym 'Node' -> 'Node.js': Common short name for the same runtime,pending
+JD043,Backend Developer Intern,PostgreSQL,,,True,False,Missing,required,missed_required,"Required: REST APIs, PostgreSQL and Node.js.",,pending
+JD043,Backend Developer Intern,REST APIs,,,True,False,Missing,required,missed_required,"Required: REST APIs, PostgreSQL and Node.js.",,pending
+JD044,Content Writer Intern,Content Writing,Content Writing,exact,True,True,Correct,required,,"Required: SEO, Content Writing and Copy Editing.",,pending
+JD044,Content Writer Intern,Research,Research,exact,True,True,Correct,optional,,Bonus if you have used Research.,,pending
+JD044,Content Writer Intern,SEO,SEO,exact,True,True,Correct,required,,"Required: SEO, Content Writing and Copy Editing.",,pending
+JD044,Content Writer Intern,SAP,SAP,exact,False,True,Wrong,,in_vocabulary_unsupported,'SAP' is approved vocabulary but the description never mentions it or its synonyms.,,pending
+JD044,Content Writer Intern,Copy Editing,,,True,False,Missing,required,missed_required,"Required: SEO, Content Writing and Copy Editing.",,pending
+JD045,Marketing Intern,Email Marketing,Email Marketing,exact,True,True,Correct,required,,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",,pending
+JD045,Marketing Intern,Social Media Marketing,Social Media,synonym,True,True,Correct,required,,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",Synonym 'Social Media' -> 'Social Media Marketing': Truncated form; the JD lists Social Media Marketing (JUDGEMENT CALL) | Model tag 'Social Media' mapped to Social Media Marketing (flagged judgement call; see sensitivity analysis).,confirmed (D2)
+JD045,Marketing Intern,Canva,,,True,False,Missing,optional,missed_optional,Nice to have: Canva.,,pending
+JD045,Marketing Intern,Copywriting,,,True,False,Missing,required,missed_required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",,pending
+JD046,UI/UX Design Intern,Prototyping,Prototyping,exact,True,True,Correct,required,,"You will use User Research, Design Systems, Figma and Prototyping every day.",,pending
+JD046,UI/UX Design Intern,User Research,User Research,exact,True,True,Correct,required,,"You will use User Research, Design Systems, Figma and Prototyping every day.",,pending
+JD046,UI/UX Design Intern,Wireframing,Wireframing,exact,True,True,Correct,optional,,Nice to have: Wireframing.,,pending
+JD046,UI/UX Design Intern,Problem Solving,Problem Solving,out_of_vocabulary,False,True,Wrong,,out_of_vocabulary,'Problem Solving' is not in the approved vocabulary and is not mentioned in the description.,,pending
+JD046,UI/UX Design Intern,Design Systems,,,True,False,Missing,required,missed_required,"You will use User Research, Design Systems, Figma and Prototyping every day.",,pending
+JD046,UI/UX Design Intern,Figma,,,True,False,Missing,required,missed_required,"You will use User Research, Design Systems, Figma and Prototyping every day.",,pending
+JD047,Finance Intern,Accounting,Accounting,exact,True,True,Correct,optional,,Nice to have: Accounting.,,pending
+JD047,Finance Intern,Financial Modelling,Financial Modeling,synonym,True,True,Correct,required,,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",Synonym 'Financial Modeling' -> 'Financial Modelling': US/UK spelling variant of the approved term,pending
+JD047,Finance Intern,GST,GST,exact,True,True,Correct,required,,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",,pending
+JD047,Finance Intern,Microsoft Excel,Excel,synonym,True,True,Correct,required,,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",Synonym 'Excel' -> 'Microsoft Excel': Common short name for the same product,pending
+JD047,Finance Intern,Tally,Tally,exact,True,True,Correct,required,,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",,pending
+JD047,Finance Intern,SAP,SAP,exact,False,True,Wrong,,in_vocabulary_unsupported,'SAP' is approved vocabulary but the description never mentions it or its synonyms.,,pending
+JD048,Machine Learning Intern,Machine Learning,ML,synonym,True,True,Correct,required,,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",Synonym 'ML' -> 'Machine Learning': Standard abbreviation,pending
+JD048,Machine Learning Intern,Pandas,Pandas,exact,True,True,Correct,required,,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",,pending
+JD048,Machine Learning Intern,PyTorch,PyTorch,exact,True,True,Correct,optional,,Bonus if you have used PyTorch.,,pending
+JD048,Machine Learning Intern,Python,Python,exact,True,True,Correct,required,,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",,pending
+JD048,Machine Learning Intern,SQL,SQL,exact,True,True,Correct,required,,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",,pending
+JD048,Machine Learning Intern,Statistics,Statistics,exact,True,True,Correct,required,,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",,pending
+JD049,Customer Support Intern,Written English,Written English,exact,True,True,Correct,required,,"You will use Microsoft Excel, Customer Support and Written English every day.",,pending
+JD049,Customer Support Intern,Zendesk,Zendesk,exact,True,True,Correct,optional,,"Zendesk is a plus, not a must.",,pending
+JD049,Customer Support Intern,Customer Support,,,True,False,Missing,required,missed_required,"You will use Microsoft Excel, Customer Support and Written English every day.",,confirmed (D5)
+JD049,Customer Support Intern,Microsoft Excel,,,True,False,Missing,required,missed_required,"You will use Microsoft Excel, Customer Support and Written English every day.",,pending
+JD050,HR Intern,HR Operations,HR Operations,exact,True,True,Correct,required,,"Required: HR Operations, Microsoft Excel and Recruiting.",,pending
+JD050,HR Intern,Interviewing,Interviewing,exact,True,True,Correct,optional,,Nice to have: Interviewing.,,pending
+JD050,HR Intern,Microsoft Excel,Excel,synonym,True,True,Correct,required,,"Required: HR Operations, Microsoft Excel and Recruiting.",Synonym 'Excel' -> 'Microsoft Excel': Common short name for the same product,pending
+JD050,HR Intern,Recruiting,Recruiting,exact,True,True,Correct,required,,"Required: HR Operations, Microsoft Excel and Recruiting.",,pending

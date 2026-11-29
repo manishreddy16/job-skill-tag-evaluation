@@ -1,0 +1,228 @@
+jd_id,title,skill,requirement,evidence,annotation_source,review_note,owner_review
+JD001,Data Analyst Intern,Microsoft Excel,required,"We need someone who knows Python, Statistics and Microsoft Excel.",automated_rule_extraction+ai_review,,pending
+JD001,Data Analyst Intern,Python,required,"We need someone who knows Python, Statistics and Microsoft Excel.",automated_rule_extraction+ai_review,,pending
+JD001,Data Analyst Intern,Statistics,required,"We need someone who knows Python, Statistics and Microsoft Excel.",automated_rule_extraction+ai_review,,pending
+JD001,Data Analyst Intern,Data Cleaning,optional,"Data Cleaning is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD002,Frontend Developer Intern,CSS,required,"You will use React, TypeScript, CSS and JavaScript every day.",automated_rule_extraction+ai_review,,pending
+JD002,Frontend Developer Intern,JavaScript,required,"You will use React, TypeScript, CSS and JavaScript every day.",automated_rule_extraction+ai_review,,pending
+JD002,Frontend Developer Intern,React,required,"You will use React, TypeScript, CSS and JavaScript every day.",automated_rule_extraction+ai_review,,pending
+JD002,Frontend Developer Intern,TypeScript,required,"You will use React, TypeScript, CSS and JavaScript every day.",automated_rule_extraction+ai_review,,pending
+JD002,Frontend Developer Intern,HTML,optional,Nice to have: HTML.,automated_rule_extraction+ai_review,,pending
+JD003,Backend Developer Intern,Docker,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",automated_rule_extraction+ai_review,,pending
+JD003,Backend Developer Intern,Git,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",automated_rule_extraction+ai_review,,pending
+JD003,Backend Developer Intern,Node.js,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",automated_rule_extraction+ai_review,,pending
+JD003,Backend Developer Intern,PostgreSQL,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",automated_rule_extraction+ai_review,,pending
+JD003,Backend Developer Intern,REST APIs,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",automated_rule_extraction+ai_review,,pending
+JD003,Backend Developer Intern,Python,optional,Bonus if you have used Python.,automated_rule_extraction+ai_review,,pending
+JD004,Content Writer Intern,Content Writing,required,"We need someone who knows Content Writing, Research and WordPress.",automated_rule_extraction+ai_review,,pending
+JD004,Content Writer Intern,Research,required,"We need someone who knows Content Writing, Research and WordPress.",automated_rule_extraction+ai_review,,pending
+JD004,Content Writer Intern,WordPress,required,"We need someone who knows Content Writing, Research and WordPress.",automated_rule_extraction+ai_review,,pending
+JD004,Content Writer Intern,SEO,optional,Bonus if you have used SEO.,automated_rule_extraction+ai_review,,pending
+JD005,Marketing Intern,Canva,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",automated_rule_extraction+ai_review,,pending
+JD005,Marketing Intern,Copywriting,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",automated_rule_extraction+ai_review,,pending
+JD005,Marketing Intern,Email Marketing,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",automated_rule_extraction+ai_review,,pending
+JD005,Marketing Intern,Google Analytics,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",automated_rule_extraction+ai_review,,pending
+JD005,Marketing Intern,Social Media Marketing,optional,Bonus if you have used Social Media Marketing.,automated_rule_extraction+ai_review,,pending
+JD006,UI/UX Design Intern,Design Systems,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",automated_rule_extraction+ai_review,,pending
+JD006,UI/UX Design Intern,Figma,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",automated_rule_extraction+ai_review,,pending
+JD006,UI/UX Design Intern,User Research,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",automated_rule_extraction+ai_review,,pending
+JD006,UI/UX Design Intern,Wireframing,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",automated_rule_extraction+ai_review,,pending
+JD006,UI/UX Design Intern,Prototyping,optional,Nice to have: Prototyping.,automated_rule_extraction+ai_review,,pending
+JD007,Finance Intern,Accounting,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",automated_rule_extraction+ai_review,,pending
+JD007,Finance Intern,Financial Modelling,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",automated_rule_extraction+ai_review,,pending
+JD007,Finance Intern,GST,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",automated_rule_extraction+ai_review,,pending
+JD007,Finance Intern,Microsoft Excel,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",automated_rule_extraction+ai_review,,pending
+JD007,Finance Intern,Tally,optional,Bonus if you have used Tally.,automated_rule_extraction+ai_review,,pending
+JD008,Machine Learning Intern,Machine Learning,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",automated_rule_extraction+ai_review,,confirmed (D4)
+JD008,Machine Learning Intern,PyTorch,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD008,Machine Learning Intern,Python,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD008,Machine Learning Intern,SQL,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD008,Machine Learning Intern,Statistics,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD008,Machine Learning Intern,Pandas,optional,Bonus if you have used Pandas.,automated_rule_extraction+ai_review,,pending
+JD009,Customer Support Intern,Customer Support,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",automated_rule_extraction+ai_review,,pending
+JD009,Customer Support Intern,Microsoft Excel,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",automated_rule_extraction+ai_review,,pending
+JD009,Customer Support Intern,Written English,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",automated_rule_extraction+ai_review,,pending
+JD009,Customer Support Intern,Zendesk,optional,Bonus if you have used Zendesk.,automated_rule_extraction+ai_review,,pending
+JD010,HR Intern,HR Operations,required,"You will use Recruiting, Interviewing and HR Operations every day.",automated_rule_extraction+ai_review,,pending
+JD010,HR Intern,Interviewing,required,"You will use Recruiting, Interviewing and HR Operations every day.",automated_rule_extraction+ai_review,,pending
+JD010,HR Intern,Recruiting,required,"You will use Recruiting, Interviewing and HR Operations every day.",automated_rule_extraction+ai_review,,pending
+JD010,HR Intern,Microsoft Excel,optional,"Microsoft Excel is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD011,Data Analyst Intern,Data Cleaning,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",automated_rule_extraction+ai_review,,pending
+JD011,Data Analyst Intern,Microsoft Excel,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",automated_rule_extraction+ai_review,,pending
+JD011,Data Analyst Intern,Power BI,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",automated_rule_extraction+ai_review,,pending
+JD011,Data Analyst Intern,SQL,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",automated_rule_extraction+ai_review,,pending
+JD011,Data Analyst Intern,Tableau,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",automated_rule_extraction+ai_review,,pending
+JD011,Data Analyst Intern,Python,optional,Bonus if you have used Python.,automated_rule_extraction+ai_review,,pending
+JD012,Frontend Developer Intern,CSS,required,"You will use CSS, TypeScript and Git every day.",automated_rule_extraction+ai_review,,pending
+JD012,Frontend Developer Intern,Git,required,"You will use CSS, TypeScript and Git every day.",automated_rule_extraction+ai_review,,pending
+JD012,Frontend Developer Intern,TypeScript,required,"You will use CSS, TypeScript and Git every day.",automated_rule_extraction+ai_review,,pending
+JD012,Frontend Developer Intern,HTML,optional,Bonus if you have used HTML.,automated_rule_extraction+ai_review,,pending
+JD013,Backend Developer Intern,Node.js,required,"You will use Node.js, PostgreSQL and Python every day.",automated_rule_extraction+ai_review,,pending
+JD013,Backend Developer Intern,PostgreSQL,required,"You will use Node.js, PostgreSQL and Python every day.",automated_rule_extraction+ai_review,,pending
+JD013,Backend Developer Intern,Python,required,"You will use Node.js, PostgreSQL and Python every day.",automated_rule_extraction+ai_review,,pending
+JD013,Backend Developer Intern,Docker,optional,Nice to have: Docker.,automated_rule_extraction+ai_review,,pending
+JD014,Content Writer Intern,Content Writing,required,"We need someone who knows Research, SEO and Content Writing.",automated_rule_extraction+ai_review,,pending
+JD014,Content Writer Intern,Research,required,"We need someone who knows Research, SEO and Content Writing.",automated_rule_extraction+ai_review,,pending
+JD014,Content Writer Intern,SEO,required,"We need someone who knows Research, SEO and Content Writing.",automated_rule_extraction+ai_review,,pending
+JD014,Content Writer Intern,WordPress,optional,"WordPress is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD015,Marketing Intern,Canva,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",automated_rule_extraction+ai_review,,pending
+JD015,Marketing Intern,Copywriting,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",automated_rule_extraction+ai_review,,pending
+JD015,Marketing Intern,Email Marketing,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",automated_rule_extraction+ai_review,,pending
+JD015,Marketing Intern,Google Analytics,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",automated_rule_extraction+ai_review,,pending
+JD015,Marketing Intern,Social Media Marketing,optional,Bonus if you have used Social Media Marketing.,automated_rule_extraction+ai_review,,pending
+JD016,UI/UX Design Intern,Design Systems,required,"You must be comfortable with Prototyping, Figma and Design Systems.",automated_rule_extraction+ai_review,,pending
+JD016,UI/UX Design Intern,Figma,required,"You must be comfortable with Prototyping, Figma and Design Systems.",automated_rule_extraction+ai_review,,pending
+JD016,UI/UX Design Intern,Prototyping,required,"You must be comfortable with Prototyping, Figma and Design Systems.",automated_rule_extraction+ai_review,,pending
+JD016,UI/UX Design Intern,Wireframing,optional,Nice to have: Wireframing.,automated_rule_extraction+ai_review,,pending
+JD017,Finance Intern,Accounting,required,"Required: Tally, Accounting and Financial Modelling.",automated_rule_extraction+ai_review,,pending
+JD017,Finance Intern,Financial Modelling,required,"Required: Tally, Accounting and Financial Modelling.",automated_rule_extraction+ai_review,,pending
+JD017,Finance Intern,Tally,required,"Required: Tally, Accounting and Financial Modelling.",automated_rule_extraction+ai_review,,pending
+JD017,Finance Intern,GST,optional,Bonus if you have used GST.,automated_rule_extraction+ai_review,,confirmed (D8)
+JD018,Machine Learning Intern,Machine Learning,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",automated_rule_extraction+ai_review,,pending
+JD018,Machine Learning Intern,Pandas,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",automated_rule_extraction+ai_review,,pending
+JD018,Machine Learning Intern,PyTorch,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",automated_rule_extraction+ai_review,,pending
+JD018,Machine Learning Intern,SQL,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",automated_rule_extraction+ai_review,,pending
+JD018,Machine Learning Intern,Statistics,optional,Bonus if you have used Statistics.,automated_rule_extraction+ai_review,,pending
+JD019,Customer Support Intern,Customer Support,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",automated_rule_extraction+ai_review,,pending
+JD019,Customer Support Intern,Microsoft Excel,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",automated_rule_extraction+ai_review,,pending
+JD019,Customer Support Intern,Written English,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",automated_rule_extraction+ai_review,,pending
+JD019,Customer Support Intern,Zendesk,optional,Bonus if you have used Zendesk.,automated_rule_extraction+ai_review,,pending
+JD020,HR Intern,Interviewing,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",automated_rule_extraction+ai_review,,pending
+JD020,HR Intern,Microsoft Excel,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",automated_rule_extraction+ai_review,,pending
+JD020,HR Intern,Recruiting,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",automated_rule_extraction+ai_review,,pending
+JD020,HR Intern,HR Operations,optional,"HR Operations is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD021,Data Analyst Intern,Data Cleaning,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",automated_rule_extraction+ai_review,,pending
+JD021,Data Analyst Intern,SQL,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",automated_rule_extraction+ai_review,,pending
+JD021,Data Analyst Intern,Statistics,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",automated_rule_extraction+ai_review,,pending
+JD021,Data Analyst Intern,Tableau,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",automated_rule_extraction+ai_review,,pending
+JD021,Data Analyst Intern,Python,optional,Nice to have: Python.,automated_rule_extraction+ai_review,,pending
+JD022,Frontend Developer Intern,CSS,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",automated_rule_extraction+ai_review,,pending
+JD022,Frontend Developer Intern,HTML,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",automated_rule_extraction+ai_review,,pending
+JD022,Frontend Developer Intern,JavaScript,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",automated_rule_extraction+ai_review,,pending
+JD022,Frontend Developer Intern,React,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",automated_rule_extraction+ai_review,,pending
+JD022,Frontend Developer Intern,TypeScript,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",automated_rule_extraction+ai_review,,pending
+JD022,Frontend Developer Intern,Git,optional,"Git is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD023,Backend Developer Intern,Docker,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",automated_rule_extraction+ai_review,,pending
+JD023,Backend Developer Intern,Node.js,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",automated_rule_extraction+ai_review,,pending
+JD023,Backend Developer Intern,Python,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",automated_rule_extraction+ai_review,,pending
+JD023,Backend Developer Intern,REST APIs,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",automated_rule_extraction+ai_review,Model tag 'API' mapped to REST APIs (flagged judgement call; see sensitivity analysis).,confirmed (D1)
+JD023,Backend Developer Intern,PostgreSQL,optional,Bonus if you have used PostgreSQL.,automated_rule_extraction+ai_review,,pending
+JD024,Content Writer Intern,Copy Editing,required,"We need someone who knows WordPress, Copy Editing and SEO.",automated_rule_extraction+ai_review,,pending
+JD024,Content Writer Intern,SEO,required,"We need someone who knows WordPress, Copy Editing and SEO.",automated_rule_extraction+ai_review,,pending
+JD024,Content Writer Intern,WordPress,required,"We need someone who knows WordPress, Copy Editing and SEO.",automated_rule_extraction+ai_review,,pending
+JD024,Content Writer Intern,Research,optional,"Research is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD025,Marketing Intern,Canva,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",automated_rule_extraction+ai_review,,pending
+JD025,Marketing Intern,Email Marketing,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",automated_rule_extraction+ai_review,,pending
+JD025,Marketing Intern,Google Analytics,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",automated_rule_extraction+ai_review,,pending
+JD025,Marketing Intern,Social Media Marketing,optional,"Social Media Marketing is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD026,UI/UX Design Intern,Design Systems,required,"We need someone who knows Wireframing, Design Systems and Figma.",automated_rule_extraction+ai_review,,pending
+JD026,UI/UX Design Intern,Figma,required,"We need someone who knows Wireframing, Design Systems and Figma.",automated_rule_extraction+ai_review,,pending
+JD026,UI/UX Design Intern,Wireframing,required,"We need someone who knows Wireframing, Design Systems and Figma.",automated_rule_extraction+ai_review,,pending
+JD026,UI/UX Design Intern,Prototyping,optional,"Prototyping is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD027,Finance Intern,Accounting,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",automated_rule_extraction+ai_review,,pending
+JD027,Finance Intern,Financial Modelling,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",automated_rule_extraction+ai_review,,pending
+JD027,Finance Intern,GST,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",automated_rule_extraction+ai_review,,pending
+JD027,Finance Intern,Tally,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",automated_rule_extraction+ai_review,,pending
+JD027,Finance Intern,Microsoft Excel,optional,Nice to have: Microsoft Excel.,automated_rule_extraction+ai_review,,pending
+JD028,Machine Learning Intern,Machine Learning,required,"You will use Machine Learning, Pandas and PyTorch every day.",automated_rule_extraction+ai_review,,confirmed (D4)
+JD028,Machine Learning Intern,Pandas,required,"You will use Machine Learning, Pandas and PyTorch every day.",automated_rule_extraction+ai_review,,pending
+JD028,Machine Learning Intern,PyTorch,required,"You will use Machine Learning, Pandas and PyTorch every day.",automated_rule_extraction+ai_review,,pending
+JD028,Machine Learning Intern,Python,optional,Bonus if you have used Python.,automated_rule_extraction+ai_review,,pending
+JD029,Customer Support Intern,Microsoft Excel,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",automated_rule_extraction+ai_review,,pending
+JD029,Customer Support Intern,Written English,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",automated_rule_extraction+ai_review,,pending
+JD029,Customer Support Intern,Zendesk,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",automated_rule_extraction+ai_review,,pending
+JD029,Customer Support Intern,Customer Support,optional,Nice to have: Customer Support.,automated_rule_extraction+ai_review,"Title says Customer Support, but the description lists it as 'Nice to have'. Annotated OPTIONAL because the description text is the evidence; title alone is not.",confirmed (D3)
+JD030,HR Intern,HR Operations,required,"Required: Microsoft Excel, HR Operations and Recruiting.",automated_rule_extraction+ai_review,,pending
+JD030,HR Intern,Microsoft Excel,required,"Required: Microsoft Excel, HR Operations and Recruiting.",automated_rule_extraction+ai_review,,pending
+JD030,HR Intern,Recruiting,required,"Required: Microsoft Excel, HR Operations and Recruiting.",automated_rule_extraction+ai_review,,pending
+JD030,HR Intern,Interviewing,optional,"Interviewing is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD031,Data Analyst Intern,Data Cleaning,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD031,Data Analyst Intern,Microsoft Excel,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD031,Data Analyst Intern,Python,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD031,Data Analyst Intern,Statistics,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD031,Data Analyst Intern,SQL,optional,"SQL is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD032,Frontend Developer Intern,Git,required,"You will use React, HTML, JavaScript and Git every day.",automated_rule_extraction+ai_review,,pending
+JD032,Frontend Developer Intern,HTML,required,"You will use React, HTML, JavaScript and Git every day.",automated_rule_extraction+ai_review,,pending
+JD032,Frontend Developer Intern,JavaScript,required,"You will use React, HTML, JavaScript and Git every day.",automated_rule_extraction+ai_review,,pending
+JD032,Frontend Developer Intern,React,required,"You will use React, HTML, JavaScript and Git every day.",automated_rule_extraction+ai_review,,pending
+JD032,Frontend Developer Intern,CSS,optional,Bonus if you have used CSS.,automated_rule_extraction+ai_review,,pending
+JD033,Backend Developer Intern,Git,required,"Required: Python, Node.js, PostgreSQL and Git.",automated_rule_extraction+ai_review,,pending
+JD033,Backend Developer Intern,Node.js,required,"Required: Python, Node.js, PostgreSQL and Git.",automated_rule_extraction+ai_review,,pending
+JD033,Backend Developer Intern,PostgreSQL,required,"Required: Python, Node.js, PostgreSQL and Git.",automated_rule_extraction+ai_review,,pending
+JD033,Backend Developer Intern,Python,required,"Required: Python, Node.js, PostgreSQL and Git.",automated_rule_extraction+ai_review,,pending
+JD033,Backend Developer Intern,REST APIs,optional,Nice to have: REST APIs.,automated_rule_extraction+ai_review,,confirmed (D8)
+JD034,Content Writer Intern,Content Writing,required,"You will use WordPress, Research and Content Writing every day.",automated_rule_extraction+ai_review,,pending
+JD034,Content Writer Intern,Research,required,"You will use WordPress, Research and Content Writing every day.",automated_rule_extraction+ai_review,,pending
+JD034,Content Writer Intern,WordPress,required,"You will use WordPress, Research and Content Writing every day.",automated_rule_extraction+ai_review,,pending
+JD034,Content Writer Intern,SEO,optional,Nice to have: SEO.,automated_rule_extraction+ai_review,,pending
+JD035,Marketing Intern,Canva,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",automated_rule_extraction+ai_review,,pending
+JD035,Marketing Intern,Copywriting,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",automated_rule_extraction+ai_review,,pending
+JD035,Marketing Intern,Email Marketing,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",automated_rule_extraction+ai_review,,pending
+JD035,Marketing Intern,Google Analytics,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",automated_rule_extraction+ai_review,,pending
+JD035,Marketing Intern,Social Media Marketing,optional,Nice to have: Social Media Marketing.,automated_rule_extraction+ai_review,,pending
+JD036,UI/UX Design Intern,Figma,required,"Required: User Research, Figma and Wireframing.",automated_rule_extraction+ai_review,,pending
+JD036,UI/UX Design Intern,User Research,required,"Required: User Research, Figma and Wireframing.",automated_rule_extraction+ai_review,,pending
+JD036,UI/UX Design Intern,Wireframing,required,"Required: User Research, Figma and Wireframing.",automated_rule_extraction+ai_review,,pending
+JD036,UI/UX Design Intern,Design Systems,optional,"Design Systems is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD037,Finance Intern,Accounting,required,"You will use Financial Modelling, Tally and Accounting every day.",automated_rule_extraction+ai_review,,pending
+JD037,Finance Intern,Financial Modelling,required,"You will use Financial Modelling, Tally and Accounting every day.",automated_rule_extraction+ai_review,,pending
+JD037,Finance Intern,Tally,required,"You will use Financial Modelling, Tally and Accounting every day.",automated_rule_extraction+ai_review,,pending
+JD037,Finance Intern,GST,optional,Bonus if you have used GST.,automated_rule_extraction+ai_review,,pending
+JD038,Machine Learning Intern,Pandas,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",automated_rule_extraction+ai_review,,pending
+JD038,Machine Learning Intern,PyTorch,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",automated_rule_extraction+ai_review,,pending
+JD038,Machine Learning Intern,Python,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",automated_rule_extraction+ai_review,,pending
+JD038,Machine Learning Intern,SQL,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",automated_rule_extraction+ai_review,,pending
+JD038,Machine Learning Intern,Statistics,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",automated_rule_extraction+ai_review,,pending
+JD038,Machine Learning Intern,Machine Learning,optional,Bonus if you have used Machine Learning.,automated_rule_extraction+ai_review,,pending
+JD039,Customer Support Intern,Customer Support,required,"You will use Microsoft Excel, Customer Support and Written English every day.",automated_rule_extraction+ai_review,,pending
+JD039,Customer Support Intern,Microsoft Excel,required,"You will use Microsoft Excel, Customer Support and Written English every day.",automated_rule_extraction+ai_review,,pending
+JD039,Customer Support Intern,Written English,required,"You will use Microsoft Excel, Customer Support and Written English every day.",automated_rule_extraction+ai_review,,pending
+JD039,Customer Support Intern,Zendesk,optional,"Zendesk is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD040,HR Intern,Interviewing,required,"Required: Recruiting, Interviewing and Microsoft Excel.",automated_rule_extraction+ai_review,,pending
+JD040,HR Intern,Microsoft Excel,required,"Required: Recruiting, Interviewing and Microsoft Excel.",automated_rule_extraction+ai_review,,pending
+JD040,HR Intern,Recruiting,required,"Required: Recruiting, Interviewing and Microsoft Excel.",automated_rule_extraction+ai_review,,pending
+JD040,HR Intern,HR Operations,optional,"HR Operations is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD041,Data Analyst Intern,Data Cleaning,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",automated_rule_extraction+ai_review,,pending
+JD041,Data Analyst Intern,Microsoft Excel,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",automated_rule_extraction+ai_review,,pending
+JD041,Data Analyst Intern,Power BI,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",automated_rule_extraction+ai_review,,confirmed (D11)
+JD041,Data Analyst Intern,SQL,optional,Bonus if you have used SQL.,automated_rule_extraction+ai_review,,pending
+JD042,Frontend Developer Intern,Git,required,"We need someone who knows JavaScript, React and Git.",automated_rule_extraction+ai_review,,pending
+JD042,Frontend Developer Intern,JavaScript,required,"We need someone who knows JavaScript, React and Git.",automated_rule_extraction+ai_review,,pending
+JD042,Frontend Developer Intern,React,required,"We need someone who knows JavaScript, React and Git.",automated_rule_extraction+ai_review,,pending
+JD042,Frontend Developer Intern,CSS,optional,"CSS is a plus, not a must.",automated_rule_extraction+ai_review,,confirmed (D8)
+JD043,Backend Developer Intern,Node.js,required,"Required: REST APIs, PostgreSQL and Node.js.",automated_rule_extraction+ai_review,,pending
+JD043,Backend Developer Intern,PostgreSQL,required,"Required: REST APIs, PostgreSQL and Node.js.",automated_rule_extraction+ai_review,,pending
+JD043,Backend Developer Intern,REST APIs,required,"Required: REST APIs, PostgreSQL and Node.js.",automated_rule_extraction+ai_review,,pending
+JD043,Backend Developer Intern,Git,optional,Nice to have: Git.,automated_rule_extraction+ai_review,,pending
+JD044,Content Writer Intern,Content Writing,required,"Required: SEO, Content Writing and Copy Editing.",automated_rule_extraction+ai_review,,pending
+JD044,Content Writer Intern,Copy Editing,required,"Required: SEO, Content Writing and Copy Editing.",automated_rule_extraction+ai_review,,pending
+JD044,Content Writer Intern,SEO,required,"Required: SEO, Content Writing and Copy Editing.",automated_rule_extraction+ai_review,,pending
+JD044,Content Writer Intern,Research,optional,Bonus if you have used Research.,automated_rule_extraction+ai_review,,pending
+JD045,Marketing Intern,Copywriting,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",automated_rule_extraction+ai_review,,pending
+JD045,Marketing Intern,Email Marketing,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",automated_rule_extraction+ai_review,,pending
+JD045,Marketing Intern,Social Media Marketing,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",automated_rule_extraction+ai_review,Model tag 'Social Media' mapped to Social Media Marketing (flagged judgement call; see sensitivity analysis).,confirmed (D2)
+JD045,Marketing Intern,Canva,optional,Nice to have: Canva.,automated_rule_extraction+ai_review,,pending
+JD046,UI/UX Design Intern,Design Systems,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",automated_rule_extraction+ai_review,,pending
+JD046,UI/UX Design Intern,Figma,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",automated_rule_extraction+ai_review,,pending
+JD046,UI/UX Design Intern,Prototyping,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",automated_rule_extraction+ai_review,,pending
+JD046,UI/UX Design Intern,User Research,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",automated_rule_extraction+ai_review,,pending
+JD046,UI/UX Design Intern,Wireframing,optional,Nice to have: Wireframing.,automated_rule_extraction+ai_review,,pending
+JD047,Finance Intern,Financial Modelling,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",automated_rule_extraction+ai_review,,pending
+JD047,Finance Intern,GST,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",automated_rule_extraction+ai_review,,pending
+JD047,Finance Intern,Microsoft Excel,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",automated_rule_extraction+ai_review,,pending
+JD047,Finance Intern,Tally,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",automated_rule_extraction+ai_review,,pending
+JD047,Finance Intern,Accounting,optional,Nice to have: Accounting.,automated_rule_extraction+ai_review,,pending
+JD048,Machine Learning Intern,Machine Learning,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD048,Machine Learning Intern,Pandas,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD048,Machine Learning Intern,Python,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD048,Machine Learning Intern,SQL,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD048,Machine Learning Intern,Statistics,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",automated_rule_extraction+ai_review,,pending
+JD048,Machine Learning Intern,PyTorch,optional,Bonus if you have used PyTorch.,automated_rule_extraction+ai_review,,pending
+JD049,Customer Support Intern,Customer Support,required,"You will use Microsoft Excel, Customer Support and Written English every day.",automated_rule_extraction+ai_review,,confirmed (D5)
+JD049,Customer Support Intern,Microsoft Excel,required,"You will use Microsoft Excel, Customer Support and Written English every day.",automated_rule_extraction+ai_review,,pending
+JD049,Customer Support Intern,Written English,required,"You will use Microsoft Excel, Customer Support and Written English every day.",automated_rule_extraction+ai_review,,pending
+JD049,Customer Support Intern,Zendesk,optional,"Zendesk is a plus, not a must.",automated_rule_extraction+ai_review,,pending
+JD050,HR Intern,HR Operations,required,"Required: HR Operations, Microsoft Excel and Recruiting.",automated_rule_extraction+ai_review,,pending
+JD050,HR Intern,Microsoft Excel,required,"Required: HR Operations, Microsoft Excel and Recruiting.",automated_rule_extraction+ai_review,,pending
+JD050,HR Intern,Recruiting,required,"Required: HR Operations, Microsoft Excel and Recruiting.",automated_rule_extraction+ai_review,,pending
+JD050,HR Intern,Interviewing,optional,Nice to have: Interviewing.,automated_rule_extraction+ai_review,,pending
