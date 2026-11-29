@@ -1,221 +1,320 @@
 # Job-Skill Tag Evaluation
 
-An evaluation (not a model-building) project that audits an existing AI model which predicts the skills required by job descriptions. The model's tags are scored against ground truth annotated from the description text (independently of the model's predictions; AI-assisted, see the disclosure below) for 50 synthetic job descriptions, using precision, recall and F1, with separate recall for required and optional skills.
+An evaluation project that audits an existing AI model's skill predictions across 50 synthetic job descriptions. The model's predicted skills are compared against a ground-truth set derived from the job description text and an approved skill vocabulary.
 
-> **No model was built, trained, fine-tuned or deployed.** This is an evaluation and analysis only.
+The evaluation measures precision, recall and F1-score, with separate recall metrics for required and optional skills. It also investigates recurring prediction errors and proposes an improvement to the tagging process.
 
-## Problem statement
+> **Scope:** This project evaluates an existing model. No model was built, trained, fine-tuned or deployed.
 
-A job board uses an AI model to read job descriptions (JDs) and predict required skills. Those predictions drive student-to-job matching:
+## Problem Statement
 
-* a **wrong** tag can match a student to an unsuitable job;
-* a **missing** tag can hide a relevant job from a student who is qualified.
+A job board uses an AI model to identify skills from job descriptions. These predictions influence student-to-job matching.
 
-## Evaluation objectives
+- **Wrong predictions** may match students with jobs for which they do not have the required skills.
+- **Missing predictions** may prevent qualified students from discovering relevant opportunities.
 
-1. Establish ground truth from the description text, independently of the model's predictions.
-2. Classify every tag as **Correct (TP)**, **Wrong (FP)** or **Missing (FN)**.
-3. Report micro-averaged **precision, recall, F1**, plus **required-skill recall** and **optional-skill recall**, every figure traceable to TP/FP/FN counts.
-4. Identify three recurring failure patterns with real examples (original `jd_id` values).
-5. Recommend one highest-priority improvement and a measurable validation experiment.
+The objective is to assess the quality of the predicted skill tags and identify opportunities to improve the system.
+
+## Evaluation Objectives
+
+1. Establish ground truth from the job description text using an approved skill vocabulary.
+2. Classify predicted tags as Correct (TP), Wrong (FP) or Missing (FN).
+3. Calculate precision, recall and F1-score.
+4. Report required-skill recall and optional-skill recall separately.
+5. Identify recurring model failure patterns using specific job description examples.
+6. Recommend an improvement and define a measurable validation approach.
 
 ## Dataset
 
-| File | Content |
+| File | Description |
 |---|---|
-| `data/job-descriptions-tagged.csv` | 50 JDs; columns `jd_id, title, company, description, model_tags` (tags separated by `;`) |
-| `data/skill-list.csv` | 54 approved skills (single column `skill`) |
+| `data/job-descriptions-tagged.csv` | 50 job descriptions with titles, companies, descriptions and model-predicted tags |
+| `data/skill-list.csv` | Approved vocabulary containing 54 skills |
 
-Both files are byte-identical copies of the inputs (SHA-256 verified). Quality checks found: 50 unique IDs (`JD001`–`JD050`), no missing values, one consistent delimiter, no duplicate tags. Observations that matter: the model emits **non-canonical spellings** of real skills (18 tags, e.g. `Node`, `Excel`, `Postgres`) and **16 tags that are not in the approved vocabulary** (`Leadership`, `Teamwork`, `Problem Solving`, `Communication`, `Time Management`). Every description also contains the boilerplate sentence "Good communication matters in this team."
+Both input files are preserved unchanged.
+
+The dataset contains 50 unique job IDs (`JD001`–`JD050`). The model predictions include both non-canonical skill names and tags outside the approved vocabulary.
+
+**Dataset limitation:** The job descriptions are synthetic and templated. Results should therefore be interpreted within the scope of this dataset rather than as a measure of real-world model performance.
 
 ## Methodology
 
-1. **Annotate** each JD from its description text only (titles are not evidence). Extraction was automated and rule-based (whole-word, case-sensitive, longest-match-first, sentence-level requirement cues); an AI assistant then reviewed the extractions against the description text. This is **not** a human review of all 50 descriptions; the decisions the project owner personally confirmed are recorded in [`REVIEW_LOG.md`](REVIEW_LOG.md).
-2. **Normalise** model tags with a documented synonym table, then classify each tag as Correct / Wrong / Missing.
-3. **Score** with micro-averaged counts pooled over all JDs.
-4. **Audit**: 13 automated reconciliation checks (IDs, vocabulary membership, no double counting, totals reconcile, independent set-based recomputation of TP/FP/FN/P/R/F1). One check (ground-truth skills re-found in their descriptions) reuses the extractor and is labelled a consistency check, not an independent one. The notebook repeats the independent recomputation.
+The evaluation follows four main stages.
 
-Two extraction bugs were found and fixed during development, and are worth knowing about because they are the traps this task contains:
+### 1. Ground-Truth Annotation
 
-* a skill name inside the **job title** ("as a Machine Learning Intern") must not count as a requirement;
-* "Research" must not be extracted from inside the approved skill "User Research".
+Ground truth was derived from the job description text rather than from the model's predictions.
 
-## Ground-truth policy
+A rule-based extraction process identifies approved skills using whole-word matching, sentence-level requirement cues and longest-match-first handling. An AI assistant reviewed the extracted annotations against the description text.
 
-* A skill is in the ground truth if the description explicitly names an approved skill in a sentence that expects or desires it. Names are kept exactly as in `skill-list.csv`. A skill that is also the job title still counts when the description names it in a requirement or optional sentence (owner-confirmed for JD029, JD008, JD028, JD049).
-* Generic phrases ("Good communication matters") and the generic word "APIs" are **not** skill mentions. Related skills are never merged (HTML ≠ CSS ≠ JavaScript; SQL ≠ PostgreSQL).
-* A tag is **Wrong** if it is outside the vocabulary (and has no justified synonym) or the description does not support it. In-vocabulary wrong tags are verified to be absent from the description.
-* **Optional skills** ("Bonus if you have used…", "Nice to have:", "…is a plus, not a must") are still valid skill mentions: predicting one is a TP, omitting one is an FN. They are marked separately and reported in their own recall figure; they are never treated as mandatory.
-* Result: **227 ground-truth skills (177 required, 50 optional)**. Overrides of the rule extraction: **0** (the AI review proposed no changes and none of the owner-confirmed decisions changed a label).
+This was an AI-assisted annotation process, not a complete manual review of all 50 descriptions. The project owner's confirmed decisions are documented in `REVIEW_LOG.md` and marked in the result files.
 
-### Synonym normalisation (model tag → approved skill)
+### 2. Tag Normalisation
 
-| Model tag | Approved skill | Note |
-|---|---|---|
-| `Node` | Node.js | same runtime |
-| `Excel` | Microsoft Excel | same product |
-| `Postgres` | PostgreSQL | same database |
-| `JS` | JavaScript | standard abbreviation |
-| `ML` | Machine Learning | standard abbreviation |
-| `Financial Modeling` | Financial Modelling | spelling variant |
-| `API` | REST APIs | **judgement call** (flagged) |
-| `Social Media` | Social Media Marketing | **judgement call** (flagged) |
+Model predictions were mapped to approved skill names using a documented synonym table.
 
-**Mappings are context-dependent, not universal (owner rule).** A shortened or broader model tag maps to an approved skill only when that job description gives clear evidence for that specific skill; mappings are never applied automatically to unrelated descriptions. In the code a mapped tag is Correct only if the mapped skill is in that JD's ground truth, otherwise it is Wrong. All 18 synonym-mapped tags in this data are supported by their own JD. The two flagged mappings were confirmed by the owner (`API` in JD023, `Social Media` in JD045).
+Mappings are context-dependent: a model tag is accepted only when the specific job description supports the corresponding approved skill.
 
-Soft skills are deliberately **not** mapped (e.g. `Communication` is not `Written English`). Re-running without the two flagged mappings gives TP 170, FP 30, FN 57 (precision 85.0%, recall 74.9%, F1 79.6%), so conclusions do not depend on them.
+### 3. Evaluation
+
+Each prediction is classified as:
+
+- **True Positive (TP):** A predicted tag supported by the job description.
+- **False Positive (FP):** A predicted tag that is unsupported or invalid.
+- **False Negative (FN):** An approved skill supported by the description but not predicted.
+
+Metrics are calculated using micro-averaged counts across all 50 job descriptions.
+
+### 4. Validation and Auditing
+
+The evaluation script performs 13 automated reconciliation checks, including:
+
+- Unique job ID validation.
+- Vocabulary and annotation consistency.
+- Duplicate and double-counting checks.
+- Reconciliation of TP, FP and FN totals.
+- Independent set-based recomputation of the main metrics.
+
+One ground-truth consistency check reuses the extraction logic and is not treated as an independent validation. The notebook also independently recomputes the main metrics using set-based logic.
+
+## Ground-Truth Policy
+
+- A skill is included when the description explicitly names an approved skill in a sentence expressing a requirement or preference.
+- Job titles alone are not evidence. However, a skill appearing in the title is counted when the description independently names it in a requirement or optional statement.
+- Generic phrases such as "Good communication matters in this team" do not establish a specific approved skill.
+- Related skills are not automatically treated as equivalent. For example, HTML, CSS and JavaScript are separate skills.
+- Optional skills are included in the overall evaluation. Predicting an optional skill counts as a TP; omitting it counts as an FN. Optional recall is also reported separately.
+
+### Synonym Normalisation
+
+| Model tag | Approved skill |
+|---|---|
+| Node | Node.js |
+| Excel | Microsoft Excel |
+| Postgres | PostgreSQL |
+| JS | JavaScript |
+| ML | Machine Learning |
+| Financial Modeling | Financial Modelling |
+| API | REST APIs |
+| Social Media | Social Media Marketing |
+
+The final two mappings are context-dependent judgement calls confirmed by the project owner for JD023 and JD045 respectively. They are not universal equivalences.
+
+Soft-skill tags are not automatically mapped to other approved skills. For example, `Communication` is not treated as equivalent to `Written English`.
+
+The ground truth contains **227 skills: 177 required and 50 optional**.
 
 ## Results
 
-Evaluated over **200 predicted tags** and **227 ground-truth skills** in **50 JDs**.
+The evaluation covers 200 predicted tags across 50 job descriptions.
 
-| Metric | Value | Derivation |
-|---|---|---|
-| True positives (TP) | **172** | correct tags |
-| False positives (FP) | **28** | wrong tags |
-| False negatives (FN) | **55** | missing skills |
-| **Precision** | **86.0%** | 172 / (172 + 28) |
-| **Recall** | **75.8%** | 172 / (172 + 55) |
-| **F1** | **80.6%** | 2PR / (P + R) |
-| Required-skill recall | 85.9% | 152 / 177 |
-| Optional-skill recall | 40.0% | 20 / 50 |
-| Exact-match JDs (no wrong, no missing) | 4 / 50 | |
-| JDs with ≥1 wrong or missing tag | 46 / 50 | 25 with a wrong tag; 38 with a missing skill |
+| Metric | Result |
+|---|---:|
+| True Positives (TP) | 172 |
+| False Positives (FP) | 28 |
+| False Negatives (FN) | 55 |
+| Precision | **86.0%** |
+| Recall | **75.8%** |
+| F1-score | **80.6%** |
+| Required-skill recall | **85.9% (152/177)** |
+| Optional-skill recall | **40.0% (20/50)** |
+| Exact-match job descriptions | 4/50 |
 
-Precision measures how many predicted tags are correct (false matches); recall measures how many supported skills were found (hidden opportunities). Zero denominators are reported as `n/a` rather than 0.
+Precision measures how many predicted tags are correct. Recall measures how many supported skills are successfully identified. F1-score balances precision and recall.
 
-## Failure analysis
+## Failure Analysis
 
-Every one of the 83 errors (28 FP + 55 FN) is assigned to a bucket in `results/error_analysis.csv`.
+The 83 identified errors consist of 28 false positives and 55 false negatives. Three recurring patterns were identified.
 
-**P1: Generic soft-skill tags outside the approved vocabulary (16 FPs, 16 JDs).** `Leadership` ×7, `Teamwork` ×3, `Problem Solving` ×3, `Communication` ×2, `Time Management` ×1. They can never match a student's approved-skill profile, add noise, and `Communication` shows the model reacting to boilerplate present in all 50 JDs.
-* **JD026** (UI/UX Design Intern): predicted `Leadership`; the JD lists Wireframing, Design Systems, Figma (+ Prototyping as optional) and never mentions leadership.
-* **JD001** (Data Analyst Intern): predicted `Teamwork`; the JD names Python, Statistics, Microsoft Excel (+ Data Cleaning optional).
-* **JD023** (Backend Developer Intern): predicted `Communication`; only the generic sentence "Good communication matters in this team" exists, and it is not equivalent to the approved skill `Written English`.
+### P1. Generic Soft-Skill Predictions Outside the Approved Vocabulary
 
-**P2: Unsupported in-vocabulary technical tags / domain drift (12 FPs, 12 JDs).** `SAP` ×4, `Kubernetes` ×3, `Blockchain` ×3, `Machine Learning` ×2. Because these are approved skills, they *will* match students who hold them, producing false matches that pass vocabulary validation.
+**16 false positives across 16 job descriptions.**
 
-*Observation (untested hypothesis, not a separate failure category):* each of these tags appears under a single company: `Kubernetes` at Lumen Cloud Systems (3 of its 4 JDs), `Blockchain` at Kosha Fintech (3 of 5), `Machine Learning` at Nimbus AI Labs (2 of 2) and `SAP` at Orbit Logistics (4 of 5). This may suggest the model is influenced by company names rather than the JD text, but with only 50 small, synthetic JDs the association does not establish causation and was not tested.
-* **JD007** (Finance Intern): predicted `Kubernetes`; the JD lists Financial Modelling, Microsoft Excel, Accounting, GST.
-* **JD040** (HR Intern): predicted `SAP`; the JD lists Recruiting, Interviewing, Microsoft Excel.
-* **JD041** (Data Analyst Intern): predicted `Machine Learning`; the JD lists Power BI, Data Cleaning, Microsoft Excel (+ SQL optional).
+The model predicts generic tags such as Leadership, Teamwork, Problem Solving, Communication and Time Management, even when those skills are not supported by the description or are not in the approved vocabulary.
 
-**P3: Systematic omission of optional skills (30 FNs, 30 JDs).** 30 of 50 optional skills are missed (optional recall 40.0% vs required recall 85.9%), across all three phrasings ("Bonus if you have used" 11/20 missed, "is a plus, not a must" 11/15, "Nice to have" 8/15). Students who hold these skills are not surfaced for the role.
-* **JD017** (Finance Intern): "Bonus if you have used GST"; model tagged Tally, Accounting, Financial Modeling and omitted GST.
-* **JD033** (Backend Developer Intern): "Nice to have: REST APIs"; all four required skills tagged, REST APIs omitted.
-* **JD042** (Frontend Developer Intern): "CSS is a plus, not a must"; JavaScript, React, Git tagged, CSS omitted.
+Examples:
 
-A further 25 **required** skills (20 JDs) are also missed (e.g. JD010 has only 1 of its 3 required skills tagged); these are spread over many skills with no consistent trigger, so they are reported as "other", not as a fourth pattern.
+- **JD026:** Leadership was predicted, although the description focuses on Wireframing, Design Systems and Figma.
+- **JD001:** Teamwork was predicted without supporting evidence in the description.
+- **JD023:** Communication was predicted based on generic boilerplate rather than an explicit approved skill.
 
-## Proposed improvement (not implemented)
+### P2. Unsupported Technical Tags and Domain Drift
 
-**Evidence-grounded, vocabulary-constrained tagging** (addresses P1 and P2, i.e. all 28 FPs). Add a verification layer after the tagger: a tag is emitted only if it (a) maps to an approved skill, by exact name or a documented synonym such as `Node` → `Node.js`, and (b) comes with a verbatim JD span that supports it. Tags failing either test are dropped, and canonical names are emitted.
+**12 false positives across 12 job descriptions.**
 
-*Why first:* unsupported tags are never valid, occur in half the JDs and cause wrong matches; the fix is deterministic, needs no retraining and is easy to measure. P3 omissions are lower-severity and fixing them risks adding new FPs, so they are the next priority.
+The model sometimes predicts approved technical skills that are not supported by the corresponding job description. Because these skills exist in the approved vocabulary, they can create misleading matches.
 
-*Validation (proposed, not run):* run the tagger with the layer on the same 50 JDs and score against this ground truth. Pre-registered success criteria: precision rises above 86.0%; FP falls sharply; **TP does not fall** (recall, required recall and optional recall not below baseline); **no new FPs**. Add ablations (vocabulary constraint only vs evidence check only) and a fresh independently annotated JD set, because these 50 synthetic JDs are highly templated.
+Examples:
 
-## Repository structure
+- **JD007:** Kubernetes was predicted for a Finance Intern position.
+- **JD040:** SAP was predicted for an HR Intern position.
+- **JD041:** Machine Learning was predicted for a Data Analyst Intern position, while Power BI was missed.
 
-```
+**Untested observation:** Some unsupported technical tags appear repeatedly alongside particular company names in this synthetic dataset. This may indicate a company-name association, but the small dataset does not establish causation. This remains a hypothesis, not a confirmed failure category.
+
+### P3. Systematic Omission of Optional Skills
+
+**30 false negatives across 30 job descriptions.**
+
+Only 20 of the 50 optional skills were identified, resulting in 40.0% optional-skill recall compared with 85.9% required-skill recall.
+
+Examples:
+
+- **JD017:** GST was mentioned as a bonus skill but was not predicted.
+- **JD033:** REST APIs was listed as a nice-to-have skill but was omitted.
+- **JD042:** CSS was described as a plus, but the model did not predict it.
+
+Another 25 required skills were missed across 20 job descriptions. These misses were spread across different skills without one consistent trigger and are therefore treated as other errors.
+
+## Proposed Improvement
+
+### Evidence-Grounded, Vocabulary-Constrained Tagging
+
+A verification layer should be added after the existing tagging model.
+
+A predicted tag should be accepted only when:
+
+1. It maps to a skill in the approved vocabulary, either by exact name or a documented synonym.
+2. The job description contains supporting text evidence for that skill.
+3. The output uses the canonical approved skill name.
+
+Unsupported tags should be rejected before they are used for student-to-job matching.
+
+This improvement targets the 28 false positives identified in the evaluation. It is a proposal and has not been implemented or tested in this project.
+
+### Proposed Validation Plan
+
+Evaluate the existing tagging model with and without the verification layer using the same 50 job descriptions and ground truth.
+
+Success criteria:
+
+- Precision improves beyond the baseline of 86.0%.
+- False positives decrease.
+- True positives do not decrease.
+- Required-skill and optional-skill recall do not fall below their baseline values.
+- No new false positives are introduced.
+
+Additional testing should include separate ablation experiments for vocabulary validation and evidence verification, followed by evaluation on a fresh, independently annotated dataset.
+
+## Repository Structure
+
+```text
 job-skill-tag-evaluation/
 ├── README.md
-├── REVIEW_LOG.md                 # who decided / reviewed what (owner vs AI vs code)
-├── HANDOFF.md                    # project state + continuation prompt
+├── REVIEW_LOG.md
 ├── requirements.txt
 ├── .gitignore
 ├── data/
-│   ├── job-descriptions-tagged.csv   # input (unchanged)
-│   └── skill-list.csv                # input (unchanged)
+│   ├── job-descriptions-tagged.csv
+│   └── skill-list.csv
 ├── notebooks/
-│   └── skill_tag_evaluation.ipynb    # executed notebook, 14 sections
+│   └── skill_tag_evaluation.ipynb
 ├── src/
-│   ├── evaluate_skill_tags.py        # annotation, evaluation, metrics, audits, CLI
-│   └── report_writers.py             # Excel + one-page PDF writers (added helper module)
+│   ├── evaluate_skill_tags.py
+│   └── report_writers.py
 └── results/
-    ├── evaluation_results.xlsx       # 6-sheet workbook
+    ├── evaluation_results.xlsx
     ├── jd_level_results.csv
     ├── tag_level_results.csv
     ├── ground_truth_annotations.csv
     ├── error_analysis.csv
-    └── analysis_report.pdf           # one page
+    └── analysis_report.pdf
 ```
-
-`src/report_writers.py` is the only deviation from the requested layout; it keeps report formatting separate from evaluation logic.
 
 ## Installation
 
-Python 3.10+ (tested on 3.12).
+**Requirements:** Python 3.10 or later.
+
+Create and activate a virtual environment:
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
 ```
 
-## Run the notebook
+Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Linux/macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## Running the Project
+
+### Run the Evaluation Script
+
+```bash
+python src/evaluate_skill_tags.py
+```
+
+To specify input and output directories:
+
+```bash
+python src/evaluate_skill_tags.py --data-dir data --results-dir results
+```
+
+The script calculates evaluation metrics, performs automated checks and generates the result files.
+
+### Run the Notebook
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace notebooks/skill_tag_evaluation.ipynb
 ```
 
-or open `notebooks/skill_tag_evaluation.ipynb` in Jupyter/VS Code and run all cells (any working directory works). It re-derives all metrics, independently recomputes TP/FP/FN/P/R/F1 with plain set logic, and checks consistency with the saved result files. It does not overwrite `results/`.
+Alternatively, open the notebook in Jupyter or VS Code and execute all cells.
 
-## Run the script
+The notebook presents the analysis and independently recomputes the main evaluation metrics.
 
-```bash
-python src/evaluate_skill_tags.py                       # defaults: data/ -> results/
-python src/evaluate_skill_tags.py --data-dir data --results-dir results
-```
+## Output Files
 
-It prints the headline metrics, runs the audit checks (non-zero exit on failure) and regenerates all six files in `results/`. The workbook's formulas are recalculated when opened in Excel/LibreOffice; the copy in this repository was already recalculated.
-
-## Output descriptions
-
-| File | Content |
+| File | Description |
 |---|---|
-| `evaluation_results.xlsx` | *Executive Summary* (formula-driven counts and metrics checked against the script), *JD-Level Evaluation*, *Tag-Level Evaluation*, *Ground Truth*, *Error Analysis*, *Methodology* (all filterable) |
-| `jd_level_results.csv` | One row per JD: ground truth, model tags, correct/wrong/missing, TP/FP/FN, required/optional split, P/R/F1 |
-| `tag_level_results.csv` | One row per evaluated tag: label, requirement type, error reason, evidence/note, owner-review status (255 rows = 172 Correct + 28 Wrong + 55 Missing) |
-| `ground_truth_annotations.csv` | 227 annotations: canonical skill, required/optional, evidence sentence, review note, annotation source (`automated_rule_extraction+ai_review`), owner-review status (`confirmed (D#)` or `pending`) |
-| `error_analysis.csv` | All 83 errors with pattern assignment and evidence |
-| `analysis_report.pdf` | One-page summary |
+| `evaluation_results.xlsx` | Executive summary, JD-level evaluation, tag-level evaluation, ground truth, error analysis and methodology |
+| `jd_level_results.csv` | Evaluation results for each job description |
+| `tag_level_results.csv` | Individual Correct, Wrong and Missing tag classifications |
+| `ground_truth_annotations.csv` | Extracted skills, requirement types, evidence and review status |
+| `error_analysis.csv` | False-positive and false-negative analysis with failure-pattern assignments |
+| `analysis_report.pdf` | One-page summary of the evaluation |
 
-## Review record
+## Review and Quality Assurance
 
-The full record is in [`REVIEW_LOG.md`](REVIEW_LOG.md). In short:
+The project includes `REVIEW_LOG.md`, which records the project owner's confirmed decisions, AI-assisted review and automated validation.
 
-* **Decisions personally confirmed by the project owner (D1-D12):** the two flagged synonym mappings and JD029; the rule that synonym mappings are context-dependent; that a skill also appearing in the job title still counts when the description names it (JD008, JD028, JD049); that optional skills stay counted (JD017, JD033, JD042); that specific tags are wrong predictions (Teamwork JD001, Communication JD031, Kubernetes JD007, Leadership and SAP JD040, Machine Learning JD041); and the wording of the company-name hypothesis. None of these changed a label or a metric.
-* **Items marked in the result files:** 10 of 227 ground-truth annotations and 16 of 255 tag-level rows are marked `confirmed (D#)` in the `owner_review` column; every other row is `pending`.
-* **Automated checks (code):** 13 reconciliation checks, an independent set-based recomputation, workbook formulas compared with script values.
-* **AI review (Claude):** rule-based extraction plus an AI review of the annotations against the text.
+- 10 of 227 ground-truth annotations are marked as owner-confirmed.
+- 16 of 255 tag-level records are marked as owner-confirmed.
+- Other records remain marked as pending manual review.
+- The evaluation script passed all 13 automated audit checks.
+- The notebook was executed successfully using Jupyter.
+
+The results are reproducible from the supplied input files and evaluation script. Pending annotations should be manually reviewed before treating the ground truth as fully human-validated.
 
 ## AI Tool Usage Disclosure
 
-This project was led and directed by me, with AI tools used selectively as productivity and development assistants.
+This project was directed by me, with AI tools used as productivity and development assistants.
 
 **My Contributions**
-* Understood the problem statement and established the objectives of the evaluation.
-* Defined and directed the evaluation approach, including the criteria for correct (TP), wrong (FP) and missing (FN) skill tags.
-* Made the decisions on synonyms and optional skills: confirmed the three flagged items (`API` to REST APIs, `Social Media` to Social Media Marketing, JD029 Customer Support as optional), set the rule that synonym mappings are context-dependent, and confirmed that optional skills remain counted in recall.
-* Directed the data-analysis workflow and the development of the evaluation pipeline.
-* Examined the evaluation results and investigated model failure patterns, personally reviewing and confirming a set of representative wrong and missing tags (see `REVIEW_LOG.md`) and approving the wording of the company-name hypothesis as untested.
-* Reviewed the generated outputs and directed corrections (for example, labelling AI-assisted annotations accurately and clarifying an audit check).
-* Organised the project deliverables and prepared the repository for submission.
+- Defined the evaluation approach and criteria for Correct, Wrong and Missing skill tags.
+- Made decisions on synonym handling and the treatment of optional skills.
+- Reviewed selected examples of incorrect and missing predictions and confirmed the decisions documented in `REVIEW_LOG.md`.
+- Directed the analysis of evaluation results and failure patterns.
+- Reviewed the generated deliverables and directed documentation and methodology corrections.
 
 **AI Assistance**
-* **ChatGPT:** used to clarify the assignment requirements, discuss evaluation methodology, plan the project structure and support analytical decision-making.
-* **Claude:** used selectively for Python implementation, data processing, annotation suggestions (rule-based extraction and AI review), metric calculations, report generation and technical documentation.
+- **ChatGPT:** Used to discuss evaluation methodology, clarify requirements, plan the project structure and support analytical decision-making.
+- **Claude:** Used for Python implementation assistance, data processing, annotation suggestions, metric calculations, report generation and technical documentation.
 
-**What was AI-assisted and what was not verified by me**
-* The code, the ground-truth annotations and the generated reports were produced with AI assistance.
-* I have **not** independently annotated all 50 descriptions, manually verified every result or written every line of code. Annotations outside the items listed in `REVIEW_LOG.md` were reviewed by the AI and automated checks only, and are marked `pending` in `owner_review`.
-* The evaluation approach, analytical direction and final project decisions were guided by me.
+**Verification Limitations**
 
-### Manual verification checklist (remaining)
+The implementation, ground-truth annotations and generated reports involved AI assistance. I have not independently annotated all 50 job descriptions or manually verified every result. Records not listed as owner-confirmed in `REVIEW_LOG.md` remain pending manual review.
 
-- [x] Confirm the two flagged synonym mappings and the JD029 treatment (done; D1-D3).
-- [x] Review representative Wrong and Missing cases: soft-skill FPs, in-vocabulary FPs, title-skill FNs, optional-skill FNs (done for the cases in `REVIEW_LOG.md`; D4-D11).
-- [ ] Read the remaining descriptions (ideally all 50) against `results/ground_truth_annotations.csv`; rows marked `pending` have not been personally reviewed.
-- [ ] Spot-check further rows of `tag_level_results.csv` (filter `owner_review = pending`).
-- [ ] Re-run the script and notebook on your machine (see instructions above) and confirm the same metrics.
+The final evaluation decisions and project direction were guided by me.
